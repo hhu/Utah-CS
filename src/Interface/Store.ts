@@ -13,7 +13,7 @@ export class AppStore {
         this.selectedDistricts = [];
         this.showPercentage = true;
         makeAutoObservable(this);
-        this.currentShownCSType = 'CS';
+        this.currentShownCSType = 'CSC';
         this.schoolYearShowing = '2023-24';
         this.dataLoading = true;
     }
